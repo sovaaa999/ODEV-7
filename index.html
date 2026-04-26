@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FocusLight</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<h1>FocusLight</h1>
+<ul>
+<li><a href="#ozellikler">Özellikler</a></li>
+<li><a href="#neden">Neden Biz?</a></li>
+<li><a href="#satin-al">Satın Al</a></li>
+</ul>
+</nav>
+
+<main class="top-layout">
+<aside class="sidebar">
+<h3>Kontrol</h3>
+<ul>
+<li>Odak Modu</li>
+<li>Uyku Modu</li>
+<li>Zamanlayıcı</li>
+</ul>
+</aside>
+
+<section class="hero">
+<div class="content">
+
+<div class="lamp-box">
+<span class="badge">Yeni Nesil</span>
+<div class="scene-wrap" aria-label="3 boyutlu lamba görseli">
+<div class="lamp-stage">
+<div class="stage-glow"></div>
+<img id="lampImage" class="lamp-image" src="assets/hero-lamp.png" alt="FocusLight masa lambası">
+</div>
+</div>
+</div>
+
+<h2>Odaklan, Daha Hızlı Bitir</h2>
+<p>FocusLight; ders, iş ve gece çalışma saatlerinde yormayan ışık ile verimini artırır.</p>
+
+<div class="cta-group">
+<a class="btn" href="#satin-al">Hemen Satın Al</a>
+<span class="price-note">Bugüne özel %20 indirim</span>
+</div>
+<div class="light-control">
+<label for="lightRotate">Işığı Döndür</label>
+<input type="range" id="lightRotate" min="-65" max="65" value="0">
+<span id="angleValue">0deg</span>
+</div>
+
+</div>
+</section>
+</main>
+
+<section id="ozellikler" class="features">
+
+<div class="card">
+<h3>💡 Işık Kontrolü</h3>
+<p>Renk ve parlaklık ayarı</p>
+</div>
+
+<div class="card">
+<h3>🎵 Odak Müziği</h3>
+<p>Beyin dalgası uyumlu sesler</p>
+</div>
+
+<div class="card">
+<h3>⏱ Zamanlayıcı</h3>
+<p>Pomodoro desteği</p>
+</div>
+
+</section>
+
+<section class="price-section">
+<div class="price-box">
+<p class="price-label">Kampanyalı Fiyat</p>
+<div class="price-row">
+<span class="old-price">2.499 TL</span>
+<span class="new-price">1.999 TL</span>
+</div>
+<p class="price-meta">Son 24 saat kampanyası · Ücretsiz kargo</p>
+<a class="btn" href="#satin-al">Kampanyadan Yararlan</a>
+</div>
+</section>
+
+<section id="neden" class="trust">
+<h2>Neden FocusLight?</h2>
+<div class="trust-grid">
+<div class="trust-card">
+<h3>2 Yıl Garanti</h3>
+<p>Uzun ömürlü kullanım için resmi garanti desteği.</p>
+</div>
+<div class="trust-card">
+<h3>Ücretsiz Kargo</h3>
+<p>Türkiye geneli hızlı ve ücretsiz teslimat.</p>
+</div>
+<div class="trust-card">
+<h3>14 Gün İade</h3>
+<p>Memnun kalmazsan koşulsuz iade imkanı.</p>
+</div>
+</div>
+</section>
+
+<section class="reviews">
+<h2>Kullanıcılar Ne Diyor?</h2>
+<p class="review-score">4.8/5 ortalama puan · 2300+ mutlu kullanıcı</p>
+<div class="review-grid">
+<article class="review-card">
+<p>"Gece çalışırken göz yorgunluğum ciddi şekilde azaldı."</p>
+<span>- Elif, Tıp öğrencisi</span>
+</article>
+<article class="review-card">
+<p>"Hem masa üstünde premium duruyor hem de ışığı çok dengeli."</p>
+<span>- Mert, Yazılımcı</span>
+</article>
+</div>
+</section>
+
+<section class="faq">
+<h2>Sık Sorulan Sorular</h2>
+<div class="faq-list">
+<details>
+<summary>Kargo kaç günde gelir?</summary>
+<p>Büyük şehirlere 1-2 iş günü, diğer bölgelere 2-4 iş günü içinde teslim edilir.</p>
+</details>
+<details>
+<summary>İade ve garanti koşulları nelerdir?</summary>
+<p>14 gün koşulsuz iade ve 2 yıl resmi garanti desteği bulunur.</p>
+</details>
+<details>
+<summary>Işık şiddeti ayarlanabiliyor mu?</summary>
+<p>Evet. Çalışma, odak ve gece modu için farklı parlaklık seviyeleri vardır.</p>
+</details>
+<details>
+<summary>Enerji tüketimi yüksek mi?</summary>
+<p>Düşük enerji tüketimli LED sistem sayesinde uzun süreli kullanımda da tasarruf sağlar.</p>
+</details>
+</div>
+</section>
+
+<section id="satin-al" class="offer">
+<p>Stoklar sınırlı. Bu hafta sipariş verenlere ücretsiz masa aparatı hediyesi.</p>
+<a class="btn" href="#">Sepete Ekle</a>
+</section>
+
+<a class="mobile-cta" href="#satin-al">Hemen Satın Al · 1.999 TL</a>
+
+</body>
+<script src="script.js"></script>
+</html>
